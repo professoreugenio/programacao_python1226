@@ -14,6 +14,8 @@ git switch -c nomedabranch
 git add .
 git commit -m "nomedaatualização"
 git push --set-upstream origin nomedabranch
+git push
+
 <!-- obs: este git push --set... somente na primeira vez -->
 <!-- depois use só: git push -->
 <!--  -->
